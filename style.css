@@ -1,0 +1,51 @@
+body {
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.logo {
+    display: block;
+    margin: auto;
+}
+
+.container {
+    background-color: #ff3e9e90;
+    width: 70%;
+    margin: 0 auto 0;
+    padding: 25px 25px 15px;
+    border: none;
+}
+
+.head {
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+
+.que {
+  color: #eaeaea;
+}
+
+.box {
+    padding: 5px 25px;
+    font-weight: bolder;
+    background-color: white;
+    border: none;
+}
+
+.fog {
+    color: black;
+    float: right;
+}
+
+.btn {
+    font-weight: bold;
+    color: white;
+    background-color: black;
+    padding: 10px 75px;
+    margin: 15px auto 8px;
+    border: none;
+}
